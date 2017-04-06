@@ -5,3 +5,4 @@ I'm Sorry, its Game Time is an interactive installation by Joshua Mitchell. It i
 Video Documentation: https://www.youtube.com/watch?v=UBlNF0G8GuU&feature=youtu.be
 
 ![](https://github.com/jcmitch1013/PC_Joshua/blob/Final-Committ/Scoreboard/Photo%20Doc/IMG_8014.jpg)
+![](https://github.com/jcmitch1013/PC_Joshua/blob/Final-Committ/Scoreboard/Photo%20Doc/pic-0017.png)
